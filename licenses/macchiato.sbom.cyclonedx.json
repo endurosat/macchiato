@@ -1,0 +1,4341 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:42d8b296-47d8-3c98-bb14-4c837fb2325b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-13T08:29:37Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "author": "OWASP Foundation",
+          "group": "org.cyclonedx",
+          "name": "cyclonedx-maven-plugin",
+          "version": "2.9.3",
+          "description": "CycloneDX Maven plugin",
+          "hashes": [
+            {
+              "alg": "MD5",
+              "content": "e7c87ab327b65b23c681fc9dc8bb620b"
+            },
+            {
+              "alg": "SHA-1",
+              "content": "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+            },
+            {
+              "alg": "SHA-256",
+              "content": "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+            },
+            {
+              "alg": "SHA-512",
+              "content": "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+            },
+            {
+              "alg": "SHA-384",
+              "content": "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+            },
+            {
+              "alg": "SHA3-384",
+              "content": "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+            },
+            {
+              "alg": "SHA3-256",
+              "content": "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+            },
+            {
+              "alg": "SHA3-512",
+              "content": "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar",
+      "group": "org.endurosat",
+      "name": "macchiato",
+      "version": "8.0.0",
+      "purl": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar"
+    },
+    "properties": [
+      {
+        "name": "maven.goal",
+        "value": "makeBom"
+      },
+      {
+        "name": "maven.scopes",
+        "value": "compile,runtime"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.franca/org.franca.deploymodel.dsl@0.13.1?type=jar",
+      "publisher": "Eclipselabs",
+      "group": "org.franca",
+      "name": "org.franca.deploymodel.dsl",
+      "version": "0.13.1",
+      "description": "Franca IDL is a textual language which allows to define software interfaces and APIs in a consistent, user-friendly way. Franca includes a framework for IDL transformation and building code generators from API specifications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "39d9acc8d9af9d1cb4865b4d79b5fe7f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "885e1ce4c13bf98fde13848432945487a91f50b3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0725df733a420b392c2aaa26941737120ac0859de5fc520826787474848eebcc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "edc0b22dc94a7c6d97e4f89647f45d6117b8f9163c527255c46fa4d9875a85bafebcd58f63956f75f27c21b876b49d45a495692092a7e30d275c5b550e8f4204"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c2235f8e274c91f072123b274c68d70770a2a82e8866e04ada08304537a271582dfdd39d456f8251d2eab3ab34cf0246"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "0365c887526bccdde2bdf6ff9bb909294090abef9c64a945948d6043cc474171d706a0b5c2366a25f7227588b96f53fe"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "e41b916064c18b97fba9132515a0c223660bfb8a749659d0792283a6d6ed0a2c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "fb27362e9ef6da1c973b55e47daa96fe77c053ed72e768ab49f697cb980cf7583dbc5e35b8eddb130392f687e6df7bcacfa9898365da4b0cbbd95f65f1efa6fe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.franca/org.franca.deploymodel.dsl@0.13.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/franca/franca/org.franca.deploymodel.dsl"
+        },
+        {
+          "type": "build-system",
+          "url": "https://nanosite.ci.cloudbees.com/job/Franca-main/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/issues/list"
+        },
+        {
+          "type": "vcs",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/source/browse/org.franca.deploymodel.dsl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.franca/org.franca.core@0.13.1?type=jar",
+      "publisher": "Eclipselabs",
+      "group": "org.franca",
+      "name": "org.franca.core",
+      "version": "0.13.1",
+      "description": "This Eclipse plugin contains the Franca ecore model and some central base classes and tools for the Franca framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c23d251bcf5c9fe591a8853c91ff2322"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9ec2894e8bf0b7fcc0dbacc38c66ffc3cdeec5da"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60b95f1f910093a41ef59c1ad0bd2542c2b661a33b0517d2724cfc6bc6f65ed8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "385894f09fb92bc32235dc0b4e9fe072a0a77e837e1c1dee69ca0c815feb2f9c8b1065c043d429ca4a01d0e097d03ebca7e0dd5115bc38d5d8459c4aea150ccd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "68a2f715e8cbff03d14b5431b0c361446bbefed37d2c7fc7b448f2931c2422ecc383c29849caf35005939f68947a22e7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "572ab1cfff09d8c7bad2f425ea9f269bb5b6fdf1001670e529c5d691b5a304cd3be2b56464164a3293e873eabf13a5b8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "422d3c54269aa024740b2ae8711c24aa72a18155f8954a817c69b540d3930d0c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8e6f24605798a3bcee3b84f33ccd589c9c1f40fdeeda2a2c5f4b3b4a61c421f9da9143f7a5947719cb57cc84a8ec319957188a7439f891c32ffe9816e5ef9b5f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.franca/org.franca.core@0.13.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/franca/franca/org.franca.core"
+        },
+        {
+          "type": "build-system",
+          "url": "https://nanosite.ci.cloudbees.com/job/Franca-main/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/issues/list"
+        },
+        {
+          "type": "vcs",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/source/browse/org.franca.core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.franca/org.franca.core.dsl@0.13.1?type=jar",
+      "publisher": "Eclipselabs",
+      "group": "org.franca",
+      "name": "org.franca.core.dsl",
+      "version": "0.13.1",
+      "description": "Franca IDL is a textual language which allows to define software interfaces and APIs in a consistent, user-friendly way. Franca includes a framework for IDL transformation and building code generators from API specifications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "42d957e075ce24bb48cf8dbe2228c352"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ddabbff68ed86849726ec8d79fe19ada59e4d6e6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "bd344ba41771246cdf4e6503a3d720b21a5b65e1a8723b82953e504bdc617e7b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "dbac0d7557fd539ebf3ae9a44ae29075b499d3d568416395b60ab0439e05aca64ddb10d3ab4dfa58b5c90a453f92caa984380224d7c7bf544f6ba45c9eaeefb5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2ef108866ab70982c0108e423a39d6d2dbed9115cf80135b53f687f205936f3cc0b8f9f85e3bbd76760a5deaf0ed72b2"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "cd645e4dbb296c3565b1e6115d896dfa11677f57113f397a9c79cc5d5462accd50eb0b152d6d5627f382a87c87f239cf"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "07a172a6ecfae70281bfc187a9224e0c3ed86837b5c02471f5afef055ac8d8cd"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "465a6809f1d2b05843ebbd75a04a3c6ae9af541f9592efdaf7c8120d920895ced8b5c603ba17f2956c2b922441c9757210dca264a80df210d0a2e0274049450c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.franca/org.franca.core.dsl@0.13.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/franca/franca/org.franca.core.dsl"
+        },
+        {
+          "type": "build-system",
+          "url": "https://nanosite.ci.cloudbees.com/job/Franca-main/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/issues/list"
+        },
+        {
+          "type": "vcs",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/source/browse/org.franca.core.dsl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.franca/org.franca.generators@0.13.1?type=jar",
+      "publisher": "Eclipselabs",
+      "group": "org.franca",
+      "name": "org.franca.generators",
+      "version": "0.13.1",
+      "description": "Franca IDL is a textual language which allows to define software interfaces and APIs in a consistent, user-friendly way. Franca includes a framework for IDL transformation and building code generators from API specifications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "26a7f55c6594fef36f078f9c676d137d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bbaf0f49da2add3915b3ed704dfe641f1e4cb37f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b6f4ef5fb2a944523bd7f599244c5c6be609ee3d7837138d18d20b7f1e7dd1b7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e56b0b3d362f96aa7e180e69451630253012377f07ccd08e0a493679e63bf30336ee5cb824a562fcc55020ca950c15ef87ac5003487f2444475ba01ec22de91a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "662dc4880a94bcfd84c1f0b21034dee510892accd616a2a72463c8649265f992644d5ad8d7ce1b42d624e3c7a6fcb011"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8443f2a191b4b0780b4abb9b3cfc5b1ec4b7a368eb5765f8c7f95179e2e505a8a60553eb3964f25a313905e94819ffad"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "81cc7c9b156917f1b40a89a47610b4b31c771a952c84c58aab6b2f628938596a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f4861f2ae45aa3e5f2897c008f4c48d7ff91d46e4a55471718937b2bd031f17e866bd1d3cd5b7c38c720c4a012ec78b26c3bfd5c2c3836bfca8a08b41d7e9191"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.franca/org.franca.generators@0.13.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/franca/franca/org.franca.generators"
+        },
+        {
+          "type": "build-system",
+          "url": "https://nanosite.ci.cloudbees.com/job/Franca-main/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/issues/list"
+        },
+        {
+          "type": "vcs",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/source/browse/org.franca.generators"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.franca/org.franca.deploymodel.ext.providers@0.13.1?type=jar",
+      "publisher": "Eclipselabs",
+      "group": "org.franca",
+      "name": "org.franca.deploymodel.ext.providers",
+      "version": "0.13.1",
+      "description": "Franca IDL is a textual language which allows to define software interfaces and APIs in a consistent, user-friendly way. Franca includes a framework for IDL transformation and building code generators from API specifications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3f625f87e4804bbcbe74c767aabd3e31"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "77b6efce2362e031a3b7789b2ca07d4e52a441ae"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0e997c921266819cbc3481b5d0a430a227bdcdbee13c0e8e3cbc03a35e3915cb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bc09f9a5e2ccf07b77f064e2875330853825218da0ba8aa31aa8be93e5dbd30f288f76ec8cf3f6daab854bb1ac4f05205e0c178ab6d44085b38a8958d8811bc5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0149050b573d8ecb5fc0f9a11f0013670e33e0a2c8e424e749dc8b3219cbf3a27cb929d4ca1cd5f567120093b19b6edf"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "83d41bce6107c09517f9877403437292bdcfe8d3420dd2168165954625add3df033c9075d9f185e986f6b76d00234558"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "bbd927996e9943e8320e6bd6e0235cc69bcb860d12c97bce5a8fc927c04acfc6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "784c9d4d56d62dbe407b2319f98d0cb91ac21959dff60306565122e2e5d74d8bb1939823446dbc23604912152b30774b0bbf1d8611601afdc678ba1eb90d88aa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.franca/org.franca.deploymodel.ext.providers@0.13.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/franca/franca/org.franca.deploymodel.ext.providers"
+        },
+        {
+          "type": "build-system",
+          "url": "https://nanosite.ci.cloudbees.com/job/Franca-main/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/issues/list"
+        },
+        {
+          "type": "vcs",
+          "url": "http://code.google.com/a/eclipselabs.org/p/franca/source/browse/org.franca.deploymodel.ext.providers"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext",
+      "version": "2.38.0",
+      "description": "Core component of Xtext.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2e3f835ac386cf5b68c68ab572f0a07f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5e9dccb83ede6013ec0a15ecd33279e57d214c14"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c450f5bd89471e76e4f9745ded32e1c5865b9f8e75201cdfef1bce743c3539e1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "237bf7fa1de937595eb634e9768ad12c38f17b3d52f0c671bc66f7c621ad31e45776570dd8fb051bcaa4fd08e39ff65a0f0dd92cb64616a9c690f70580d15e1e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "84d94894cce4125ec2eda5a09981c0e3e8f4c8362109ba1498d535274d780bc9f3858dccbe801575a5c9909d5eb6f7d6"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "410d67f44d10f59c5b09f71012380fc14f7344156f8e9917a71c2c3f55d84c79ee70ed93e87f3e10133959ee541fe028"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fe533aa614e573cda86388856e9e83ed3877d79243abe168b60687a0ad7fc1ed"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3e81a476b8ef27ab4fb963026559b54add5da1ea477c4e5af8d6e3cf7ae5a76de10f3679c89dd1203c5972dac178cd398a9f3c0f59f3be6e3dd799614b41a1fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.util@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.util",
+      "version": "2.38.0",
+      "description": "Utility classes used throughout Xtext.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "861a0e76f48f026388f12e128f84cdb7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cbe7f29bde7fa3cc241fe5f8fbbc6d3f2eebd2d6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7bc302d93afc42b02c9bd95f44803fa116ead3e53c726d3cbdd446ecb3c4cb6b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a047b4e340eb445ecfa7786cb170e45fbc025fa09e2a09a0e0bc7c45612b8c1906a9a0cb91767322e0a8ec6bbbf483c5a4fc66a2a1db2ad7ab01327ab9a9be78"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b50c4677a76e02e8c998aca8a7fb3560865bb9b3887bf3aefa36e2cb0546ae8674cc8aa168336ce0c46581bdcb122749"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ca81fbdb72cc9bf102ba81811dc9301d86361d9117e428cdba84b1b9c5c01f43dff71842aac89fbf62483a6ef261f2d4"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "57638b1f7b19a79745d0e4632e91fd6c2e47d73016d6b721c0af58414a0b770a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "921f9f9f6dabfa2808e6c9bacbe472f971a5ca3fe617d7fdeda1961cef8891efcc3365c180eb2e774a7d2b632e37a985927c4aa45e5b1f6a4a932fde0dd7f554"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.util@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.util/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+      "publisher": "QOS.CH Sarl (Switzerland)",
+      "group": "ch.qos.reload4j",
+      "name": "reload4j",
+      "version": "1.2.26",
+      "description": "Reload4j revives EOLed log4j 1.x",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "33746f141a93713e900e8734ef7e6404"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f9a29cea570c15844d2ec98bf8e2e523017a6a53"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a7e86ae144541d04d24d1b7123d7425415477d50f387bb868e5c955aeaedd96f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4abb5e8dfcd24aeef2abd5fddfe81e02fd8de84193960fa7264a7ae22107abbd91aefa8128da450ac9fadede37738c00d7853beff2111bdb81f23a13d48c5779"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "705036d64a1b15d5029d3e5b807c5829f72f4a422090778003eddab9da0b79c365cfc8d9268ec33c4c66bc9ea7a5837d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "762ab202aa8f6de3a882f2d6e73153e9daaf2171caf43101076f169f769f0146e486fd6b6a36cd1240b88ae3798b422e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "8bed1099d73f3e9545f6c88ab13ce59d2ee0c30ca4f452f7d854bb03141da47b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d7c79198bffcfddc1a498c18afe18a7a01c1c5fe62dca8f0e6bf7792ec4cfdd4a446eb15336e92b78ee6006ee121b6cf8ea4b865f0d0cb872306c0ee77cccc58"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://reload4j.qos.ch"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/reload4j"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.equinox.common",
+      "version": "3.19.0",
+      "description": "Common Eclipse Runtime",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e18b532b41e99404a5e587454f7dd94f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5b6633ba85fc1c59a6024e1068a2a0a39458445d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "67474862af2ff101aaa4ddd9e097bb0f650ed61bb00367e2c1d86cc266ac97e1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "23c15e7a273b513d644baf07039583f0ca5ff5df9c6ac1ef93d9248a0d1fc5e7f531ab3e6632584005e9a27bad343cbe377e2702569789accf314776becf80ed"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6041c89d851b9c20a13c1eb7779aa1976002dc298b15b22446f17ab4e75da6ae3ec79fba9001665c0a1661fbf80dc25f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2f0296fce9eb7da3497968f7476f1d9c90bb1c954838c30ba8c53e715f128450ea701a5f9d67ae7b82aba0c76b8f1357"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9d0d6f60c0dc75c07575150821508c6b2f594dd0e0b86fcc51e0efecfcfbf0a3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bda4b47c434383ed867d5ffce2c750fae825df676d2f28ef2c8d731ef4fc1df33e5fbad40eca42f688e541bca7e846291b8a24abab452998c669125e083980d1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.equinox"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-equinox/equinox/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-equinox/equinox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.osgi",
+      "version": "3.19.0",
+      "description": "%systemBundle",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "01dea1b155702acf8996019d3e9cae97"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "07f25804defcfe435632b92ea7b9f93d352e2f65"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "54fdb98ced9062689b0459d67a202137867e8647c486b7f47ad64ea3160efa2e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e81cafc40d74c2530a19d0694bc0a5d9dc3c5c291c495bbc363dc765729ce5e1781f3bd2c6c9a072872e7183889f4fd46c5ace3c7740e687d3808458d4d59233"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8be087f70e04c5c75c1ea3dd24952eea0a6ed290d9f65a8c890fd270553d1b43dc32696e074c187f03124d96bd6c3af7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "51d7ba66f599191c78b2b52522efc6186f0c991d0351847deecc18ea3c46c796a9db6e049a8925b09491f560f15aa417"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "018c2b6c2a893c00665057f77baceaee0fa082363ce32a0dd97dff252e4c622f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1fb9a48b1b9cd3ec2e3ba4e1271f28677e1a09b669fde271838bcb6f1be1587493ebd2cf7dc33da41d0f8d0151fd1b1452f25f36965a252b00c862816b54ef44"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.equinox"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-equinox/equinox/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-equinox/equinox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.xmi@2.37.0?type=jar",
+      "group": "org.eclipse.emf",
+      "name": "org.eclipse.emf.ecore.xmi",
+      "version": "2.37.0",
+      "description": "EMF XML/XMI Persistence",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c2159560b0f43d5cf108399dafaa76c8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5491bb83af1f49f1cfd7dedacbfeea4486a8b0b0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "86607313d60acf901bee23378c9625a591b1f346a0b9c01c657a47e235d7e805"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "99cc7c1ba04e62e1358989cdaf222c71d7afcc9a0f3794aabae0034bac9c16d1867c6db880f8b947c47d598562714dd3c5681650e2f21a7896de4a6f734f8065"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dd0355ed65f894074a42f0e27ed7f68654a153e3125e0a73890eae9d87f694375b357c29c1b50eb956481fb6a210190b"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "55b6fd82347bb5d38d0698dc2082dd29a5e23e4b0b2848de9da70c5d0682497b291da6a83658f803041648e5486fb09f"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "44c5f6875f7049c29a8b6aa2a552cf3d3b143e726b9010d8c94588e0c6ffa913"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "27a0e867f1b83fecddf6ba952e902e0782837ec2f40b646fc0ee37c3b5afcca66af906da60a973b5e4d7c957ac092350accadebb7dd61ae3fdc7f3809a31f8a6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.xmi@2.37.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/emf"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-emf/org.eclipse.emf.git/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.inject/guice@7.0.0?type=jar",
+      "publisher": "Google, Inc.",
+      "group": "com.google.inject",
+      "name": "guice",
+      "version": "7.0.0",
+      "description": "Guice is a lightweight dependency injection framework for Java 8 and above",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e3052643d1c4d2acb76bdb7ee3855be6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ccc518677b9367d45f99dfa592c9b039f07687d3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "de5b0e359bd7b03ca42806b368846efd95484380fe05ae2a4ea71bc338c59c00"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "faee33dd9a53bfb961111785635bcabc496ebd227dbf530c9e95a47412cb933609d2389a1c252471714b0051c12d3259545b0496993d9a790a3db0fc86cd4b0e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a76d1319f0d5da81e893aff6ef67234250738459d311d275bdef33d7950fad4fcff38728d829d5364b2d3639fc80fa62"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "884cc2b80ef645dc04c9aad30fdd017856bec3c4aa55a18dd3c879e72c20c01b872155a0644018c0373f856a32744b9e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "e49d2141bcb70a5c405bfc7f72145cde3be8ec5db19e1d02877e5c4abfd03c2c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "baf1ade7afaa8cf08f038bfa1bf82ad6c1555e16c1daa2637075a8003faca709308204b74848eb9aea0c804d65f2d0c3ef5290a4d64a8b542be18faf8715b6b4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.inject/guice@7.0.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guice/guice"
+        },
+        {
+          "type": "build-system",
+          "url": "https://travis-ci.org/google/guice"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/guice/issues/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://groups.google.com/group/google-guice/topics"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guice/guice"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.inject",
+      "name": "jakarta.inject-api",
+      "version": "2.0.1",
+      "description": "Jakarta Dependency Injection",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "72003bf6efcc8455d414bbd7da86c11c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4c28afe1991a941d7702fe1362c365f0a8641d1e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f186b2ada470abba1cc3b4f8c4373d940fb7c71a051b2c26f7c204ad4dfb69235fbf3f9c33da36d744cb90f52d921c51d76c0ff263bacb35eafb66cab83dc47d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "405bd297a73901f013d48a0da028d04d400f3e61f4997c0e7297eb08120670a0e242e0002db8f130c33ab16cb02feb2d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4db7e54434d0a208c876868f5595b808f2728c0455feaa752ab7b569a2186fc37cb891c9aa0076de3d08f6da6ff06eba"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3a5aba9f1ff1a130b76af886123eb375fa578498490df3dc60bb7ce7d59e9404"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "00bba8efc2d6e7f0a509b321868d75f1aaf0681a750d089d913bde8424ab7bb88aadf49de6e291e352523e4f8c117b1b48033ff31d4d665dcc43c4c6ea000ba9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eclipse-ee4j/injection-api"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-ee4j/ee4j/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://dev.eclipse.org/mhonarc/lists/jakarta.ee-community/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-ee4j/injection-api"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "group": "aopalliance",
+      "name": "aopalliance",
+      "version": "1.0",
+      "description": "AOP Alliance",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "04177054e180d09e3998808efa0401c7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0235ba8b489512805ac13a8f9ea77a1ca5ebe3e8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f44a932d8c00cfeee2eb057bcd7c301a2d029063e0a916e1e20b3aec4877d19d67a2fd8aaf58fa2d5a00133d1602128a7f50912ffb6cabc7b0fdc7fbda3f8a1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4dddf44338b5aff9580da2532b81c0ac3e1d09e1f28c6db871a55cad442b705dd7791eb07f9d4577d49d0be3673ba783"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2bd64cbaf769c6e4e85e34f7a6119d89e16fbf55af3fc5d6cbd52eb214c367dec1ac7b9062ee0fb35a2e0acfc7c477e1"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d4a726b2bf8aa58197021a7d8fca674b4b2790d4c48de43a92f728866a91c2f0"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "830bc3f8328be76897990e9b9fc42eef02623115e456af96ad09b20900ad615519c8c8de60155ac04fb332eaa9510110d52edd13911af76271c71d91cbd789cc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "purl": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://aopalliance.sourceforge.net"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.antlr/antlr-runtime@3.2?type=jar",
+      "group": "org.antlr",
+      "name": "antlr-runtime",
+      "version": "3.2",
+      "description": "A framework for constructing recognizers, compilers, and translators from grammatical descriptions containing Java, C#, C++, or Python actions.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ee50af1761e704f5330997233fc632af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "31c746001016c6226bd7356c9f87a6a084ce3715"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6d9f997202cc02d4d4fa3d4e84e6d2d3de3a1b1f951e9a1a83b40d0279a50389"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "372157c98a2d72396911a20449e2abb2e867235c5f7a3d68254ec0f422ba1b2d1ba0f0be79e627b1814fccdcf1811a61d13b5d9c2dbdbe049fbd091ad59279db"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8fed681f6978b24eebbe155829696a1d8dbac51cf3c3ce913ec12bde3e8dd4eb865464f2ee3dd927baa5d47016878d63"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3ce49579c2e8fc015360825acd2e4b5618a306b54d6e5c451b6cabd33f0e393eacc579894a884c2f0f5872d7e0d8ac5e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5916a4d65f58e7fb4770152edc33e9df21b0962993d6870a3e76496b15804a0d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b929a39cda8968edd0120cbd1d8503188b93269ad9ca8b457de1f2cfe6202f5d2bcc8a276cf596095713150671ea4e25fe85176421ab43b1508dca147f5ff7bc"
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr-runtime@3.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.antlr.org"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "scpexe://antlr.org/home/mavensync/antlr-repo"
+        },
+        {
+          "type": "vcs",
+          "url": "http://fisheye2.cenqua.com/browse/antlr"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.xbase.lib",
+      "version": "2.38.0",
+      "description": "The runtime library for Xbase languages.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5ac17057282dd40e9ccb1db5e2f45254"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "09f30c2b993a6b9b4d621858dcc7775408d45db6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "68d038565bbddaa6c778147712ce8f377dec350a25cd7c3675b4e8f453941c8f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6532d17893589e818779c3fe6e7b9b19cf0c7fe1b09d4a7a238aa1d97b1c32f4937fecb9fa0569c81732494ef992c42f0aee83417642c6f32c41d1aba337ad4f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b9170a0218069147cad55c241c8afc117e1a7ff8c821c66d37e16e273e6286c84b80c4cd86a18cd3804dce7f7b0250ac"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a5527e19b0254d040d64468a7f9f61ec7cc9bb226d9b127516e64f45fe465e5fa9125c01f9936bf9d24d7165f37b841b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "55e6c089572ab407522c1827bde5be494238f57fb78a7231af7f968066f38bdc"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d31506e4bdfe95371ca03e828b0bb2d107e5df7d1394dba7c83fa062f74d6547db3cdb5f00302ca9ca67a5ec66c2af17f732cffd349e982de6433e8b5fb3acac"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.xbase.lib/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@33.4.0-jre?type=jar",
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "33.4.0-jre",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5732af16367192820c7bf177e9b29512"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "03fcc0a259f724c7de54a6a55ea7e26d3d5c0cac"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b918c98a7e44dbe94ebd9fe3e40cddaadb5a93e6a78eb6008b42df237241e538"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "778bd20c3ad83dd17d742368814cf97f28f3ec5723ef952a634290dbe0b4ced8c2a8f878d710fed10223d4393c510df39583c78921c592f605a0bb7003d98f84"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4beba310b95d9d0d6ecceec863b056ec84a3b4d8a6591b8ee3c85e4cbaf6d744a70021b1e5779d90bdb66aa6e2b9c69e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8ba470051b86bda40cf096d27f11f887f4080a8fff36b7823b0dd63a8875b043f33ebb649f44f6f2f3fcc749f61357ce"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "05caa13e6a20cec5bf02c6e49dfd9863f43edbd6778ae39dc8c89d7d3b4f559b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d829570cb2b9e446cd3afa17d523501fc4c13736ff0d1e59167bd9f0a83e2eebd489dc6e728ea06b24695d53db91fce5bc265f8a127852082a194b8a006628dd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@33.4.0-jre?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guava"
+        },
+        {
+          "type": "build-system",
+          "url": "https://github.com/google/guava/actions"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/guava/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guava/guava"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.2",
+      "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes are conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3f75955b49b6758fd6d1e1bd9bf777b3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c4a06a64e650562f30b7bf9aaec1bfed43aca12b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ff4ee76aa661708989d53d45576cff3beea9ebbd86481dbbf2ee8c81bb22f882097b430588312b711025f0e890f22c6799d722ccd422a6a7278de08660fe2f51"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "85a7bd379da27ad57a4e5c02099fef206083caa52244597ac858a921b48e2912cfa7ef0e7d0c7a10ab2dd8d0f7d6ada0"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "652b22d09b297320e62ac254801e7d3a0fd2a8038461c5cbf7a53a27d681f62b768b964aa62c864453c4e7af217c8c4a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a650b2f7982affc2dbb7e2807fbb0fbf58b74fd8dc111cc6dc5e95a00179b7e3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2c5ee7629a8fb1c952f437b80fcd1cff86c54ff81de02eda1eb73c0bbfe38d3f072946f8c6396c7f1e46e16a6d44ad393dfe6fd2dd96f75ebb854263d36bb193"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guava/failureaccess"
+        },
+        {
+          "type": "build-system",
+          "url": "https://travis-ci.org/google/guava"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/guava/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guava/failureaccess"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d094c22570d65e132c19cea5d352e381"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b421526c5f297295adef1c886e5246c39d4ac629"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "e939f08df0545847ea0d3e4b04a114b08499ad069ba8ec9461d1779f87a56e0c37273630a0f4c14e78c348d3ac7eb97f"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "1f0a8b1177773b3a8ace839df5eed63cbf56b24a38714898a6e4ed065c42559f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6b495ecc2a18b17365cb08d124a0da47f04bcdde81927b5245edf3edd8e498c3c3fb92ce6a4127f660bac851bb1d3e4510e5c20d03be47ce99dc296d360db285"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guava/listenablefuture"
+        },
+        {
+          "type": "build-system",
+          "url": "https://travis-ci.org/google/guava"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/guava/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guava/listenablefuture"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "description": "JSR305 Annotations for Findbugs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dd83accb899363c32b07d7a1b2e4ce40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca0b169d3eb2d0922dc031133a021f861a043bb3e405a88728215fd6ff00fa52fdc7347842dcc2031472e3726164bdc4"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9903fd7505218999f8262efedb3d935d64bcef84aae781064ab5e1b24755466b269517cada562fa140cd1d417ede57a1"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "223fda9a89a461afaae73b177a2dc20ed4a90f2f8757f5c65f3241b0510f00ff"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3996b5af57a5d5c6a0cd62b11773360fb051dd86a2ba968476806a2a5d32049b82d69a24a3c694e8fe4d735be6a28e41000cc500cc2a9fb577e058045855d2d6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://findbugs.sourceforge.net/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://code.google.com/p/jsr-305/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.43.0",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4f56e65c8f302ca8b4cb384c9b4a53b6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9425eee39e56b116d2b998b7c2cebcbd11a3c98b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3fbc2e98f05854c3df16df9abaa955b91b15b3ecac33623208ed6424640ef0f6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "823ea28e3c822ff48e4e985a421fa0b53ca3419e2c0635c3d4d0a9822399b6491780e26a9161d4733857c97987bff2d725ff4453b2c22ed412eef46ea27f5d84"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bb0de208c965955c3cd52415db69b9794f475df08ae46da0273c54689a143f0735a52dffaed491d80c137ef14afec1ca"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "90fe63d39de280812885d1f81d8099c211a2deef5d82ae521ec88aff1077c2bd44b0e9334c53ea9e386707ec68f811ce"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5e6baf5bdda40b096ee17e784fcc4ca9d5251a07b04de59542b0480712dd7ed4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "58031c81517dd8a700b482a33c78f3bb5eeddb2f878bee1568aa54ea502b56187bc73ad4ba046163c3b95cb5572921e6d2b0dd1d1f0905bd7996eaa2bba25812"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://checkerframework.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/typetools/checker-framework.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar",
+      "publisher": "Google LLC",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.36.0",
+      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0e48e5ba2cd0a8d8d09bad849b99f6a6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "227d4d4957ccc3dc5761bd897e3a0ee587e750a7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "77440e270b0bc9a249903c5a076c36a722c4886ca4f42675f2903a1c53ed61a5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bd6f5650902526d3db06aa1cc7bd36723658166acfabb823aca27d0b2c3814e83ae24a8217ce915c3e194c2c696a102580b4c21ef5dba61f7610bcb8d580f566"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a5cb9ba6b5bf550de90def11ec4bb014410a14949f8598856e1693e213ec0e7d2b3c6cb41b34ba8cfe209a29801de529"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "00492c18861d7d4fa5517ccf2bcc5c170b575ff9fe88fdc834827d9fc8747846d6345f5270c64dc130228f53ac96f1b6"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ec8420b1f4e27c3eef932a764c4cedc8b3547e114285227ceb0612e93648ac29"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "344bc9be8f3417d4bc3e9e073bff4657aace3cac73e5ace038a11f1435d04d3182f344b8237cd6b311ab0748042a4c4f84259713ec2dcbe472c75cde2e787320"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://errorprone.info/error_prone_annotations"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/error-prone/error_prone_annotations"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "3.0.0",
+      "description": "A set of annotations that provide additional information to the J2ObjC translator to modify the result of translation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f59529b29202a5baf37f491ea5ec8627"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7399e65dd7e9ff3404f4535b2f017093bdb134c7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "88241573467ddca44ffd4d74aa04c2bbfd11bf7c17e0c342c94c9de7a70a7c64"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1406b1aa53b19f8269129d96ce8b64bf36f215eacf7d8f1e0adadee31614e53bb3f7acf4ff97418c5bfc75677a6f3cd637c3d9889d1e85117b6fa12467c91e9f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "24373643a4e2f8e1cf919d495e1e79b24dd9dbbbeecb06477be8764313f0b3b465fde74ea2cf5542fc8cba090132052f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "afa264c8d8d946e43438ae728f0ae7a2c12797b56f9ad885d5b3e9a7396eb8481ca6840c2a990a7c5da45968794b36d8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "4df89618b479d5fbede9363c6f914218a44007f48f29c6b6d58243558ced6152"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b25b2ad8dddeed8757ffe22a96cfa7511617d86baa0ed4a25b1850162b54e1132d40dbc2dfca0a6ff0a350b16628a0d2b523418eeb8f986e0f505833da4f7181"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/j2objc/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/google/j2objc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ecore@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.ecore",
+      "version": "2.38.0",
+      "description": "Integration of Ecore files in the Xtext indexing.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3be2d13464a3ce5854b8186674bc0fdb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42bbd92047798f2258f04c2154aba385a562e85d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "94c13b487c2148c21dddb168ebcc5a28995d2dfb853bf034ade3b93903b87511"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3b047cc0087824dcdb5afe86c856fa5fcaba552543b4c6fb2712ef21d9c8d0db5565af2faa36a9b7a1033e8c5e110b41ff97dd0d99b908bee4f6806c5a23a765"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "551438608d43ca2734dfb49e8792de780d097612b7baff7177e709e0f9ecc4bb598e7f237ed6b8895d258c2aa4cb1150"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ba4e33783989ca9acf769fd5b1b2ee0b4fb2d01eb1b384c3f29eef72e5f145be5ac0ba762458e8d311af489f855b48fe"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ae2e6c9ff11f835390ad1afb2eec63f59c264f99febad53897502593c8fd1d14"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1a01801b80da811a941279430a52d281079b9003e0a09a4de80cc2da52403f3469f919a410aa7b325622fb179466878c7da12d91fa6ea90e73feb2c2f8576228"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ecore@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.ecore/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.xbase",
+      "version": "2.38.0",
+      "description": "Reusable expression language that interoperates with Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1c48be4ae1c12418cc6a3caf01cfc925"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7bba578bf790a18dd8e611e8bb7d91a17eaac920"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7e19d4ab0f4034101a886517c289d3ad5dc75e89b147f06f93fc64dbc2e1054b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f4be0494ae67a8dd1c436bc6ee273f1aa1cd72cf898f3d700877fc96e1ffe52e5afff38dc5c6adfde82e0b1ee3624185f62afafabac470978fc1cafea5216c03"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "80bd62970ded97c1ac37596a249f11b23f06e4757c3a6a698f89705fe335297426507f7ad13b46c05fbc1ad11b281552"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "7078f4fb7180c38446b8606f0b1626fdfa42aa9645f805ba709b2f5b97816a8e63c45f00c31186df68a3030e1b7b1674"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b00f637670c422409e440ab8cd6097ec9941f50ff82b4460d3b94b4a4c7db93d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "14fc252441c4014d548595c80a162f563fe8c419ea2584ebf5e75af98eeab06d26893f26a83ea9df9b1611cb561c62516ecca8d6b95e7707c12f174094e0cbbd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.xbase/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.common.types@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.common.types",
+      "version": "2.38.0",
+      "description": "JVM type model used by Xbase and other languages.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b0c226b33635113e9c335b820ee6fe33"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "571e1e32070fe56b5f7dfd3dc3432860f01c4f31"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4e1ca8f6e523026739b9c33760a235a5547e3fb85ff8349deac1ab8a484f3026"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0a6ca8c34955d4e96773ca5277baf9eb97ad94f79a1674add15453290bca792966825feee722342221f29b90b8c7f2d2c2dd05707dafb1bc87fa59f35fc66f40"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bd0a9987b243fc4e001d0930e1f1cde9c58a27d027ed18214b3ff09e24d87153c469283744761889627f94b060a1359c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8ca7c35573599c663faf6e9ea4f4e50827e142e44ecb914b1fc763c7d2073609518486ca6028ee88fe1f2ef096bbbd2c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "27a255f244aee2e680e6e282c515694925dc889049f5727aa50e006f9ec337e9"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5cc66f895ab6a5912ba490425c437c2dde599babfe1535d75c8f852c1d3ac6484695194a1b88df0e7d620a707e6c2b5508eed056675ec8138ac68b1da5430422"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.common.types@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.common.types/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@9.7.1?type=jar",
+      "publisher": "OW2",
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "9.7.1",
+      "description": "ASM, a very small and fast Java bytecode manipulation framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e2cdd32d198ad31427d298eee9d39d8d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f0ed132a49244b042cd0e15702ab9f2ce3cc8436"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4767b01603dad5c79cc1e2b5f3722f72b1059d928f184f446ba11badeb1b381b3a3a9a801cc43d25d396df950b09d19597c73173c411b1da890de808b94f1f50"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "166e2be10a19ca6a6d7cadb542eb1c948562483f02557b467a50a3d19d01318e12e5c3b495c482f3f5369be1b7f20eed"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "e301862376e84df61c3547dbf637252750224fb5b74feb82f20e1527a8e3152c45f620192a9111a2db5e2f0e73ebd7ca"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "7edcc4ff09b3ace15091a8c550f552a324b5cee6c1527944db5823df7eba8d64"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9d220edc5528e4d788605721490f3d29483dd4bd506765e85d781048419aa89b686a70e316b82ef2a856ead56bb7be6b5d52d77b7ca6f27d5e0e347e9669d731"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@9.7.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://asm.ow2.io/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://repository.ow2.org/nexus/service/local/staging/deploy/maven2"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://gitlab.ow2.org/asm/asm/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://mail.ow2.org/wws/arc/asm/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitlab.ow2.org/asm/asm/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.github.classgraph/classgraph@4.8.179?type=jar",
+      "group": "io.github.classgraph",
+      "name": "classgraph",
+      "version": "4.8.179",
+      "description": "The uber-fast, ultra-lightweight classpath and module scanner for JVM languages.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8cc922c49da71ce93a21172f7e2d530c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f159dd8bbbf381c4006c1f675ec4e648c8317f32"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "16558357f234052370109127a45d69a9bd6d8646925594792634486dc48b159d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8ae750523f086c667f1ecb22cdd02037f217b67841757c2545100ec314145268a60cc6f381bde86659fa090f1a05de8f7cf3ebaf13fb4e737fda749a1ce77078"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6357a477ed3a56bdb7ef155d3d8b18e50a3209d2c9ea214594f806fe4779988378c4c3c5f6885b4a41fe90ac1f7cdd84"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9cb145c2224af68499e3044a517d31507f6585189127545f4842e02b879492613d74909b6e38edd354bb97c954903705"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "e3153e2489ab425fba5e69677ede8aa3450ac2d3128480928abf5d1b36570fc3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f6cd8437ac84c3e506657b41d844084481a0083d6ff538031e9851b11fb63d76b1b23c04522947063522ef4851319dac4d37cab4f4368b7bd175ace89c7281ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.github.classgraph/classgraph@4.8.179?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/classgraph/classgraph"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/classgraph/classgraph/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/classgraph/classgraph"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+      "group": "org.eclipse.xtend",
+      "name": "org.eclipse.xtend.lib",
+      "version": "2.38.0",
+      "description": "The runtime library for the Xtend programming language.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6328fa59b7c514613773a3c79116582c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5d69e811a4d1b6856fc3b9c00de6f298288907d8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "001a990473c012ec05ca60fe01a3682d10a49f4f6d4db8adb40e0be8f18a4767"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3ac5ff955b9b9b73407b6eb7712f5c8b9e3ee5d33e41938ab9d6b672afce3c2c21074407d674c7b307d12e009307751bcb0165cd43cf544813c9401f2424c7d9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c66840f022eb7f764aef65c8ab181524bae54b16587b3dad351c6dd40905eb122f925e10dcf77625ce821c4dc0cba5fa"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a40ac5893df93af463c6b3b1ceaa8eb22a0d1a9aa3de303d5275483668c9c71288e9114336e3fc4778dc48debff5eb9d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cc9505d1779340f4383b1fc7482ea5d137048660746f721f5e9ae90b7a9a8214"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6e151fa14049fb6e5f8f19a8626ba6666eaf746a2701b514fa46d0022f5145fc4dcac64cf59d5a590d72ee9cb0605b786b4236c1e8c2d667bfa671fd1c2ac6f4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtend.lib/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib.macro@2.38.0?type=jar",
+      "group": "org.eclipse.xtend",
+      "name": "org.eclipse.xtend.lib.macro",
+      "version": "2.38.0",
+      "description": "The active annotations library for the Xtend programming language.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d67ffb4bd6f6c3fc71b397761b903075"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "274ad29d76289214fd2981d7defa7552a8c29424"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0282a0e032fccce0512a349270d612cf32a846346a7ca91991af3755103fe02d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "eb02893611ee3aca06770f87132d986ee3574a53f4460b5b929b15cc57aefb795dbc9b033e135d960e38751650be50bfd75b356a9ef7cbf1be1581efa96f49f9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "739b645640b9262bbe3de7a603c0397d2814a584876180495e663e9590d4d45e8575339540dbf3bcdc6e0f50a05eb3c4"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6a174326183543331a36d1bea5a31444a96c9374736fa52d1739127eb7f994be75ab3a4158377fa94509420f74e549e2"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3f94e50e0e24188ece338d7976a29e1cc9ee17b1de640fb4f3de0f8f983c8f56"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "dd03c319e8631173499c8dae3b5df5b24262381106a5e4229ac552f0a6d6e3424114c14d1ff8c9629d8ac16ef76b9ab556ff7837fb7c5c4d592ef1789adb79cc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib.macro@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtend.lib.macro/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.core@2.38.0?type=jar",
+      "group": "org.eclipse.xtend",
+      "name": "org.eclipse.xtend.core",
+      "version": "2.38.0",
+      "description": "Core language services for Xtend.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "99cfd6e0f4c22a0ea430ad8ed4dc8d6c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bb718a9e4dcecded993c4445040b11a741c93834"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "aac6d80aaa36f9e897d45c76a6df39cd17764ba53ac86fff91f35252094cf4e0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c4fd46aa0690d73481bc9e9b6f957b23e9f69a56fe7501136e78547e63d3ab597fa60f218f4d0cd4b0f6e92e61e5bee7c470098ca93d1fe05ce79eb71ff2d15f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7ce2853dbb7671f86d1abb4648eb7aaa754b7d729c3c51314dc93a1a5f878d91524189ede54d46c46ca8e858466230bd"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b0c5aef73c0104802a0cd5b55d0eda6324b37cce1fb5b23547f772d91cf98386e0485eb1c661e3fae0172577d9f208fc"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ee16a7946934274fbd0c808c5107a451aa4552346e8195664e4021c0559c23a6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d0703de1508e675db67558574d05163d8d3bfc06ce815f220165ed809ce371a068ec81f53927c47de696e4902f8c0367f853a2b84bb73647cd3869ff66774227"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.core@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtend.core/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.runtime",
+      "version": "3.31.0",
+      "description": "Core Runtime",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "835546449319327a178be6a802ad3b19"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b815a6f4da0be97526bfe7d915054e80f2bc8197"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f883cb596392adb49fa45b97e5a58b219c44d5f151c9134a4d05c68312a0a06f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8485537a65d2bf9f3350c571b0d58eefa80a8837808af3a690606be91f1bdde1604ed101612edbae01b42d655f1a43ff3a0ffd282a2670f19776b9cae22ea9b6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c61cfd5fccd278d57dfd54bb43473cb2fc72522188ffb11a80fd15af4cceed8280d91f7ce0170119315f31b64a742a6a"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "df8cbc947975091314ba48bc2ddfe370f45f59b140bcc3c2eee9800f4bdd66b7a44c9847e99a8f9986d93afbbfb244aa"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "295196d98b7a228e27a5f6e9c248f871b2a1e622d49cd0f802bf4a876d6516f5"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ebe363952a8c8a02de9245fdb56b48e399b76dee2a3683c192ea347e30b77891668e2ca96feaa9a0c1e8d427175d4296d67ed7b0b10f28d763f001cda0b200be"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.jobs@3.15.200?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.jobs",
+      "version": "3.15.200",
+      "description": "Eclipse Jobs Mechanism",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d9b821f9626b3b53f292fd343defa44a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6d32405156e9732768b3374bfb2bdcc4f49f0c54"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ceb9e68fd2226068a0e07bda3c8a21bd6cd996552874934b8026c58547ccdbd3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a63674fac438ee593be9261f8b2fc931e8eeb9686b91369b214467cdd64318d58b24f4703f096195e0b1f9fab9415fb6063fced7d323b43ae4b73e7f87dd928f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c048612d69800af17c80341aa0d792ef8983464e3432db529adfb930e6692f76b412c3c456524cf8902f5c73d617eb02"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "1f5fa650a3bed15a20af95ff472afb6422d4af6ef386a69b69008cb1993d2c8028b426916cc5f90d9c73067e56aaf6ae"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f1700a974ebee0ea8aabcec615862496206dd1057f571e561412b6c0bb248b12"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3c84d515df2d688857a80565d32a5aedbf941b16a376aed2c5c129553056ef43a93b176f548f5a878d7d4d0cbefc45f2a08428a7691dd8eba697eb58d9b6c196"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.jobs@3.15.200?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.equinox.registry",
+      "version": "3.12.0",
+      "description": "Extension Registry Support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0a84ce05215a495fccff75817cf436cb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d873328963eee04833540334b9868a4b5894f1fa"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9c8cb9ac4bf6088a9c54f69ffb44a36cb87c602fb82b474ee63c9b6be9faff30"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5edcd8a51e97de8db58eb9b2d974128b834eac1e19e245f6af025165b78814b040dbf2af7735257ed0b301cfc5639ee82cff4e97ac015be5e773bef77836b545"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a36aa484691a6266b09e6fd5d7ce9a284967612c205ad3653125e0e0dae060f9a20fc1aec757b456b25398638c28c42d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "24d72d8836d3da00f707a18e4c1a3aaee358f87e727cab728962df36f56e341d583b320e5c3de6453307b1d4f4560996"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a9874d5687444ed6d9e86ec19386bc3c8bd32b837b99a173b466221c00d29fdc"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5cd7019345efe6230113bcb3cd53e737ef08e95e5df2713694ef4841c527262f7b86a6aac3166f5f7fddbb2aaef841e5b1a92b16c5e166ceb3fefc2eabe524da"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.equinox"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-equinox/equinox/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-equinox/equinox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.equinox.preferences",
+      "version": "3.11.0",
+      "description": "Eclipse Preferences Mechanism",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "38195c235548f71116d714c140ffe525"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "94a74fb01448da1df6a0f7e896bdd2b337683745"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3a0b0d0013c02973ce45bf42f46a837c9dd218017cb469170253ea021b580045"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9f73ee74640c8ab8358a2f6cd3a4bc3d8551fe4b84a7f44c01812f4a2e1fca82620277a53a998a6f43e132c8c38dd33763e7c244e0fb0b4be07eed59bd9b7399"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "78d127fb7df678c178df59ec4afcf87e71d37558a09bb57a16b0014e33ee7147d12c16c2a867508955b990221aa8b8b4"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "46f1e67ea3b9a8ef6fcf4b93915c334099d575821fbf6bec6148c4b7c0f73cfa252cdf8bcc2dbe4d0c8bf7d593cdc910"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a8a4aed5ced66f880753c3825f2f1d8f2e3fb760af8a160fdd0633c3ee09661b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8096ba8724d090ab1bc5896b3439b7c7d273860b14ea7335133f3afff379c4c6726d3afbae9437a98e0cddbdf04924600952fac2d5a934fe39d2bf22b7335141"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.equinox"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-equinox/equinox/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-equinox/equinox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.service.prefs@1.1.2?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.osgi",
+      "name": "org.osgi.service.prefs",
+      "version": "1.1.2",
+      "description": "OSGi Companion Code for org.osgi.service.prefs Version 1.1.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "af897bbdd6af5601133c19865a7db4fa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "44351fdfb119ee920394c1a27c938288c93c03c8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "43c7c870710e363405d422da653cce0d798a4537f76e4930f79bceadd3a55345"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bdf3afdd59b791ad415706cc892ec5cc1e83f622c79a08d82a8f5192e03af74e96709d4bc6a3105b8a2950fe3440b930767cc03c3f9022d878e7e83d2a46b286"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ae750848e87836add9e3c3a9a64378bd14ac99aba96c84ef180811a5f7fe6b5b269b798ead4d5558274611c693d9f2b8"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "23787b96f9ca0d4449ed7ca1f2bdee04a41d82e7c0162f56512c01744fc05e4dd327787c914f15e4d8818e7593a2a056"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3f610476f605f8b679903980ea62fe6aa31a2b54d851b489f0fe6b0b1b2b6bd4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "da74227b900936e198caa46ea534459009a0cb39f02045e8355f3118e603c81e7b4407c5c6b43cd1d001e91bc4662acb7a6f514fbea8bd88d0bcf80e97703dc4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.osgi/org.osgi.service.prefs@1.1.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://docs.osgi.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/osgi/osgi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/osgi.annotation@8.0.1?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.osgi",
+      "name": "osgi.annotation",
+      "version": "8.0.1",
+      "description": "OSGi Annotation Release 8, Annotations for use in compiling bundles",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4f15008cd76e0c6ba527d89148c56d08"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "593d823753aa6e128129da357d7891758e66aa1d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a0e8a4c362bd3600812f37b0ea45fba966c7bc049d01fed56a09ecc74082759e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9e0dc035fd381d2f4b5c783227acd88656c7f4c8faaaa0e51178b3cd7b051871e0d7a6db906e32149d027df8dd738b27eaf80b74775dc5f6470e030c08a6b47b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3393fc41135ac929638a6a2f4fc14150a705c6576e1a739509bd7850394435c5d6c0794e44f40efdbd9a3a9f79732132"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6ec4762de433eb53ac4a4620577a83d85d06a620a96cf160c21b90ec98e48f025913932d87b9b87b2bcbcea221244d79"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ef77483de9664ad8ae772060ab8d4e84062dbfc321ed780045d0b4f47a61d04d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bc2fb8c061b3c7a1596946f3beaaa3df852cb43b353c809cfc3d91bcbbf03d19b1c0d32328864a38966b88996a50b0ddec47c4f71d7a6b84d4f4762e39717c03"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.osgi/osgi.annotation@8.0.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://docs.osgi.org/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/osgi/osgi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.contenttype@3.9.300?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.contenttype",
+      "version": "3.9.300",
+      "description": "Eclipse Content Mechanism",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6c5f72cdc96c2d51d3089345fe3ba4c2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a4670d530c7b4c2ba6d2374947d7e8bdb027d2ac"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c2c553b07ad8a69e1c8cdea48697d8d8857af140f50e4e12fecf465fb4bc2fbd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bcfbc497acc9112f50d2aed2b292ef4686405e6b3fddc97a20e970228beb2fc7ce4f99a09dca55492c3c82bf8dd7558cd20631a02f7051333037599f120f4f7f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "526e8cde9aab264b8c2e69455b68db3fee4c9e754dcaa4b2ab4da0eedd8ca88f21b5e1ed30ad0293a43301ef5e1c5d68"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "31f2879d76114789bfc36de3218f53e2a11dc2f2095f7dc3ffaa587cba32e86434aa9623eb7acdd8a402ffd68992b22b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5b1802216b6480bf9771533782734bc4f1266eb387a81841f382204fca064ac5"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6cf7b57ae967a39273324b28fe2dd4f9500bd546d63b21a98381366097f86e4b5902110a8674c7e996d21e023a8ea0b85281ac7b190de7575da6d993ff9414fe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.contenttype@3.9.300?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.app@1.7.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.equinox.app",
+      "version": "1.7.0",
+      "description": "Equinox Application Container",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7f58460fdb6a7041c06a77e7ade06734"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "27ad31338c942b3b8ff693780b99514f25257940"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "52f333392fcf4f58264c65febce3598fb1f53a55a94cdddb8b3006c9c631e29a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a0f8d9c9a4b6aec58110fd3077bf35bd3fb60e012ca044f9c942f1daf7fd682a15dab7a863493a031586d7613adab6fdbf743d164d68cdc05304d2ecbbe83c7b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7c52e837cc61837dee62f1e9358a0723914f8c7b364a054688ac4a641d684880c299ccd1b356cb4b9bba6d25ea8b7815"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4f1b024170fb6702bf9fcf336ee543f2a9cd69b6042337a17b1235f5482fcdd82cddd0390f596747dbb23803e5bec2cc"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "460fbe4238aed1d8ec5dd10c6f6f46096aae4bf0d382b8b02518f5eff89b658a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "61b7de43cd45f76cca556f2eaccc95fc22f59f2e9c3bce710bba57e7cd46cee7a22cf4c6e020d889946c585dae2248ec5f81cd74520069dcc82143001e7f73f2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.app@1.7.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.equinox"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-equinox/equinox/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-equinox/equinox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jdt/ecj@3.37.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.jdt",
+      "name": "ecj",
+      "version": "3.37.0",
+      "description": "Eclipse Compiler for Java(TM)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cea5ff9552224113a679bcb68e8b1cb7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f86bcb052b561d85465f4398b24a02ffcc0aff55"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cde026ff966b48b5e5f148b6f041ceff3cf4f85cf75155f4ec0f40e4ee14b545"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1f31bea2297013601ba7a3e0a8c65d7b621601c106fe10bf2a11af625d63aa0772941fa029fb392cd9fe2314203e6ef7e04a94dc938e15961108494139fae3e8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "57eac86f5a338d619daf6a04bbd25470b99f3c089a02cc5e299b24b577976ea33184a398722999e41fc2a78529483eaa"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9df96acc02a0ddcb375b70995fb6c3ef1065e8c302658f6536eba4413cf3777d48a24bb34db70b47d89a0a15842ddc5a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0e040233ed3a81b23317e786f137d7cf9f6b41ea2a21e98d2c6275eb4618c2fd"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "29877f0704b12139a97d417b77b5f0f7b2f01080b7d78a126898b56329b5c366fe8e8887d13ca9c4d99d97e11498337f4ff8ee6b4543df6b08c2029385a07df8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jdt/ecj@3.37.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.jdt"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-jdt/eclipse.jdt.core/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-jdt/eclipse.jdt.core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.core@3.37.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.jdt",
+      "name": "org.eclipse.jdt.core",
+      "version": "3.37.0",
+      "description": "Java Development Tools Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4130fababffe0274fdf9ac5aaa2b931e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9f7cf8e644d5fb061d794cd0a72d33f56b214c9a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dd31a1495f2a5529e58da2426c8b21932936f769263722fa3561ce0839cbfffe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "24357dc2dd8e2f723ea2376e6d60909383e5e501f89268c1363a9df588a6d8d453f45293600e31632a9fab104502cf376f9e83a5d77d12881fbb213e49dfdc20"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "68340e020d1bc9491fc3df68b0cea896ab00cc597af91c97bc8ff55106371cd00d9da898f60ccee415c6dbdfede655c3"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "872b9b2410caead8e979d541e5340f0c56efee7bc94c27025c12c91204823f71bedfb3524a1a8e668099174bba371a76"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "82b5fe987bab9829c4b4a7d36fd0ea964c28ba8e8f2b979fecce6f66726a8dc6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bddb8b35795ddfa2efa649f390bb798a70a8a634fb9e3258e37ff9e37238211f57e55ad0408e746d8af33c72610aab0fd2f95058e6a1d938f61909795e91d68f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.core@3.37.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.jdt"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-jdt/eclipse.jdt.core/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-jdt/eclipse.jdt.core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.resources@3.20.100?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.resources",
+      "version": "3.20.100",
+      "description": "Core Resource Management",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7ddee8aac2fad82b0a5c5a71d4df7b1f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6dd19c7161f9d5965394f70d7d32ff8238bdff6f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60880e30a297784a37ceb944d339852a8a6d33ff0615da043f58b458232cd163"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4e67f93b8b5359955ef1cc19f341301150e9c4260fac4ee0844370239ef6562279154ad3bc8276d781cce96443f9633ab0b34f0503f5840564f509d156416aa1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "62d0ab100323c4f182c36c585e65219f76ba95498931f2a018b499eca54b12f1c7defa35f068c55e2161f5928d5f3a81"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "17ade9c8391a2edb72e57c3c5e250a75b349cbb497a3b37fd5116de753edb9b8473938d183bff81028a4ece049ae1121"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "7ca64544ed3c64f532cff1f670d684abdaba3147e7d1f0d46f4f6449ec81cdf4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9124753d9c7244cc2bc09af19fd6bfe27fce2be67f0938cae400328ba0cc83a3bd8f6ac497a99c1af50aff18c83ce6efb71e33804a4139fb67df86ca059c3fad"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.resources@3.20.100?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.expressions@3.9.300?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.expressions",
+      "version": "3.9.300",
+      "description": "Expression Language",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f9a8ddb4c23edd97c112b345e0109fb7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "62eeac77a1db70866cab80d3948052cd472bca82"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b85cfbc5198b0abc04eb2ec312c802acf8a9d10307bdb9fa46b086951c555827"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "03775f31f24effbebfa3cfbb8a025a604aa68cc3922d8fffc6de4ddf311538ac5591792b79c9a580a9b10cd0bede00206727b72d7dc1dd73a0d78aaee6697f7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bb2003ce23a814666d6f8540921b73a28e46a156c3cad85e761753197f5b5328a892d2fd528d78eca7f4aa7a2d64e684"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "7c5cc979003291f2efd18bc17d3e55ca6662234cfa80df64d54dacc6b5f37deaa95964d0e4f7166c49ffd9077c3cdf5e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9f4c618454cb99002fa72f047f1d2b0d2b42d91fa650fa445e9090ba4ced2417"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "c907d5563c93cde2237602ce7d76bb5ac0ae47675178b7f2919a553f7ae305c28b516d937dfe922f8c3f1a83d527a23c348863e985b7ea0ac60e2bf5bd9d978d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.expressions@3.9.300?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.filesystem@1.10.300?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.filesystem",
+      "version": "1.10.300",
+      "description": "Core File Systems",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "611c05d48ae585a86d1383c2d6060dd0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9bc848bd15920f3f01336496fee25c4fb2095a5f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "710aa427aa95ecf2d1569930223c33ddf84a831836874ded5c299db83d21743d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e502563ee5131bfd6414e82cd34b3f2b9baf47727fc584cbb907558b775836fd2619cd413f446a844afaca07dc6b4177c1ef31e35ae41154fec7becd186856cc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "da54b2715240937bf710e600aaff098371ee60bc541e9a1e4ad97a9ad7022eb106a3dc5ef067d3b4e933284139b27659"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4b4a90102089599c8972637b0b29c0aa17eb9f1b97698f6ad8b149c4ded84217a23585b5aeaa1c3439ce7995df93ad84"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b3c7d0bc97800b6a410283cf43236b64f6cf337d3381517edbe6dfd1d79564d2"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8461bf7e6021a1239435f19fb4de483603356d0daddc6b7f30dd526ee193b37b7db18c2aa4a36df8af5189a20bced9176e3a13f138385c7082bee6834e58fb32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.filesystem@1.10.300?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.text@3.14.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.text",
+      "version": "3.14.0",
+      "description": "Text",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0251f3bc4627396b1ddf21eff4653893"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8e3578da612c813d7bb062a0a6d548b948b20a8d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b2fed1a6a45b17a185a19c07d082a1c69718139e101b0afbf0db0e756322d9fc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9a2f5b4718b26779e3b7b752578b9dfd808b875805f92a5847d53f1e4e572090666d0c8cf32f7e89e2a0aae034a656e48d1c61eaf5192b7edffec5ca8754b86e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a953361e6563bc1fdc383e9c2a9bdae43cb08298ffb7353f3543d503155a89e2fc07d8d1fec3019ccce98a9eaef43ed4"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b1675e542e91dbafd43e154a41acbbdeceef15b0b29c89a9aafebe66323ef4a2270507b5c683dd624aed401c9f457697"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fea4dd67e44296ecbcc582d47d3f734b563569a14ac680b5ac296867afea8818"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1cde6bb78662b5a4976f2514ee37e0b2b01ac473578466cbc8048edd8e2c4d6539d0267d3e074763969365dfb488e5f10cbb05563f5ccf0569f071aa1af28f09"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.text@3.14.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform.ui/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform.ui"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.commands@3.12.0?type=jar",
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.platform",
+      "name": "org.eclipse.core.commands",
+      "version": "3.12.0",
+      "description": "Commands",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0ab324187611c88d86d72e31f90c4e13"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d1604534d74b8119e905f58b929f3b10940c43be"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "da31fa772bffd30db84486a2ddf43c5f67774eaf3931f06d3d83b969a57ea790"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0b472313be2ad53dccb359daf0666f280c02b0e61428c93a940932dc8f96d70c1beffface4c3397b0a0404ebfc3a1cd0c315fd4058b6a98804d35ba8c7f3157d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "886c02831ed6f5cfef5228a18c630ea2ee029b9469463e9e906c3dd5d16f2dfe248d79914ddd855c0519391709d45bd7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "77e16d962fe0308c109d6d5a0e69f776bc16333449a915de8c90ed569b92bd9a415556ebce4beaf095ad45e9f4b7486f"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "aa35cec8393a0108dac20872bc5d3970433777836046e1e0d8d24e6d0c87d009"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b63cb728620b82ed3cb0e634a88d7b5692b68a23831da0fedbd9b935ba234ec2e9a88391a48c8ee660a00e6db153f6942ee087e2b39b189a0576fe2131db2521"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.platform/org.eclipse.core.commands@3.12.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://projects.eclipse.org/projects/eclipse.platform"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-platform/eclipse.platform.ui/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-platform/eclipse.platform.ui"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+      "group": "org.eclipse.emf",
+      "name": "org.eclipse.emf.ecore",
+      "version": "2.36.0",
+      "description": "EMF Ecore",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "79eb04048efc85c1de8b255435739c80"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dd0b967aee9f9b631c2d068bd0ead6b96c6be466"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "bebb33f7683098ab65997e23fc1273c58bd0d39cc9334aaa6110abe240daa3f3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "11b575c62a61f1edd44fe900cf7cf699a48927d8241aa4ee52f656aaff51399a01364fb930d3473fa2cf31600b2e05784deaeecf921061c14eb82f5225a3036b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b3a2888177ee90f72f1ef58e7ffadb216607c039008dcf3b4f2752145507c4a75b4253b5b355c46b267f92cfae7aaa77"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "0207bd0e57cc46c84dda4ab8d142d3127412929382e7fe4fa00eaecf448b0b6b6478173a45c1e52ac064637f6fe1a22f"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b069695a77a192eea875ea6bc38d5d1581f406c1ddc18cf8cc300e6875e676de"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "609d41e20af077cd56d79b4163fdf997eaf95e33f1bc9bcc7f44d7192b274e5aeb523218768451fb9bf382eb95860fcc89a7c4233ac6fdd2b95eefd164db6f97"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/emf"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-emf/org.eclipse.emf.git/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+      "group": "org.eclipse.emf",
+      "name": "org.eclipse.emf.common",
+      "version": "2.30.0",
+      "description": "EMF Common",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef2aaf619df421a869087a13e1d25078"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "28e02b110df989bbd8715f753d84e00fa9335aa0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4e4d516e2958a28b3dea3ab95bca91a14af3c3cebd11705d6027417a93178fde"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2bec402f13fa2a212dc386a36f3c19ad3bff25e4c7a025d91380c6ee43dfd6e54f2da0df2a74711edb453f7632cf70b0c62ca2c20c9887189a5c7bb48187608a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "86e8042615cebedd85b17ada9180336bc8439cd81bbeb450838bf8fa4737d81cd40d0dc747ef33f49919056ed3c258af"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4add68d41a38d599cb5daaa76178dd0ef0094ff1fe34305bf541d4b6cf907fc39d78a013eb42621c6030d05fb2ca2ebe"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "83ba1f016bdc255e1c0d901e3b22882eefc3bf77f3fb2daaba39f37ad2245592"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5e49f557469a7d1cd0319fe028c3531399391333d8b806b3c11aeb2bab1f932d5c2def7b862cf84f55dcf6cd72dd498f4e319f4aef80a316acacc75ce4059f53"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/emf"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-emf/org.eclipse.emf.git/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.testing@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.testing",
+      "version": "2.38.0",
+      "description": "Infrastructure for testing Xtext languages (supersedes org.eclipse.xtext.junit4).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "959fb775159718a7cd7d0a547aa37eea"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "95ff68a23dace0d4cd2dc94b4eb126e4ee2deff3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "609f5b2c2fd8634b8cb8b34035dde8c9a135c75228f7f0e01433fd8fac16d8b2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bf71b5e6a966acefafeca1d7dec8dfaa50082342eeb892abe74cc647dacbc00f693e7336be72e572febfcba9dd31484e665b636366bb8d0a41fe802b29602cce"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d77a84286a1ff6f16fd6eb61d69d6add7d881cc792d9c3c413f90a1ec868b3cb6201cc841822f2b4aca891a17f3ccae2"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2560b0ee4f001565785c970c9a5504eea050a7c6a63028dc55443eff0df54b00131869226670f2d00ecfd1fcee4da048"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "8cfbaa0bf338f72ff69c6688b1e109f9841cfec56a9d69d66b53c0aba495bb3e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "01d12be4c5f30f5ff4fb91a5e0c13e24fb4d9f1c3a5294181e2500cfb491faa50dbd44f315b6bed1dcec81d3de7736b02e57f77e5d691c414f8c0efdcd086c30"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.testing@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.testing/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ide@2.38.0?type=jar",
+      "group": "org.eclipse.xtext",
+      "name": "org.eclipse.xtext.ide",
+      "version": "2.38.0",
+      "description": "Platform-independent language support.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "afd5bc513c1a2b0a20045d9d6038826e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e6d9b0678bc38919c969bb757ffc913d40f948e1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4f5eafee13dad58988d13bde1b6030d6c16126387f1ca82e513fe46f7a9a5018"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "515d2bc767259bb2365cca2931fd1e04efbfadde881a73f87006c3e0b1d45d270a8b93c9db479b6efca1cb47bb4ff2b93f74e8665d542bbdf71e4b9c74b708f6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "652faf222dd94a5b25fbf1144ee407887f0ea0d869433dedfefacc611607abfefb20558a12c2a0bb8e108c0a26e59e61"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "64ec68e28eba8b9cec16d64b69b9def295e345dab9cf9f9c6b92ba0baf365f088b87b9bf4007fadf063ea715d1fd5d5d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "8549238114e86755fda962e1d8fc7514f9bd86451ad1f93124b8441db3a37151"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b7e91f9833a376a36d9ad3bb27fe0315a1dcdb21a7115dc7c16ee809bebcaf1b24559a2a4c381874c986d36c1ba4e9611cafff60c0c1223fe899204022dbc750"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ide@2.38.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/Xtext/org.eclipse.xtext.ide/"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.change@2.16.0?type=jar",
+      "group": "org.eclipse.emf",
+      "name": "org.eclipse.emf.ecore.change",
+      "version": "2.16.0",
+      "description": "EMF Change Model",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "29f894a101a078556750166819cb8dca"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c23cc5606cfeba72b6c42e06f25848ed4fc661d2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "77db96a3bd664e2a20d37a0f208fdea3d21a6f9a7efa11674f04582e6f789825"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1d7aa8eb59cdbc9dde8fa3dd6cf48711488613e0f327fec307125f11798f267f1d39d871326654a7d2a63114b387c79226f8cedb5a5773e68d7a833c2ab53a6a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae0a749f33895c709559dd0e6dbdfdb9070e133aa5b1134a1b62d6f4845d0a52f3e23a4013bc9200e1dc8c55eaf7560"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "5f60b32454e8f101bd0d808a74ba6d412f522ffd242c0cd6d290f3277c1aa18770e5a12e5ae94da6921cd5b9015162c5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "41848871dad814c9ddac49f2be30b2c10902ad160deeaafbe200f1f6797b581c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "70a2f74f106b493fd7a9ced947e9ac1c5c0e6876056a4f81930434ea85671a0069500188fbdb8d94a5b28610af33df542dc67b14caff9260a7fa09a14d46bc20"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.change@2.16.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.eclipse.org/emf"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-emf/org.eclipse.emf.git/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j@0.24.0?type=jar",
+      "group": "org.eclipse.lsp4j",
+      "name": "org.eclipse.lsp4j",
+      "version": "0.24.0",
+      "description": "Java bindings for the Language Server Protocol",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "07268ad960d21e4a0c78da3cc9735c03"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "06a0653487ea58604fc0a4fe3cdad8324b4ee3f6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2caea31ffa2abd13c6f5d13489be071ad08f108eae83a34473ac72d96cf72922"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1d881528a8a9802f3f1e24ca4381f11ee954c904811eab70361510d0e186a6450284163917529fdf2c47a50459510d46eef5f2dbc512bcc4e15a58b3254d6e9c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "88162d40451f418e4ad5bc15af7d8d21f40e1dd3fa5b514c3361a0472c5d085e0c0956d4b9464d42e02519d2fab6f304"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6384c010792c35327e13b0f3dee0eaad1e7a864fd51f045884e6474d01f0d3b36645a1887715102d659a344dc2a08af4"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ec81237b61812fdac71d9ca04ad2043cd1ee6816e1bf2ba61e7d3d39c59eeeb9"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0bb6d466cfbb4369b399d114726c01f9d75121604143444320520ff0ced258e5bd7501d56b09b485277d5b122a925ff8c749c3bca7b18216203eb1ae50d5c79d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j@0.24.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eclipse-lsp4j/lsp4j"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j.jsonrpc@0.24.0?type=jar",
+      "group": "org.eclipse.lsp4j",
+      "name": "org.eclipse.lsp4j.jsonrpc",
+      "version": "0.24.0",
+      "description": "Generic JSON-RPC implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9bdf74b2a43f29fc4146c8cd2e879764"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "27512deb3601e0cbf71d61d1a5611fb99687ab8e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7721572e849d4f359b46ede55d5604b982ff498d0d92ebc70e18029f59823c08"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9212e7a24018e02ed0b196b56826482073a0ac89b0ced5c69decc9c55bb00649acc74c2d9df4fac3450a6ebb5296914cd463605450c337674b548f2865230770"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ebef605f766e2188c8ba346d927858149856a786b383b0e5b3d7df53b4aaaaa75d000f3a77eef10dd0b72c6587b6ac25"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a00e72ec47202558ddf64e468758f1ffa098a2d8d9cd823ffb8381ffeb99442b6bf26c958641b2296019d7c353c9bfca"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f661a191d016a2bcea1ae03d286f5220883e60e971e7c5658c3be7c821295204"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6daf97360e9ed0d7dbe430c44c0ffb4b1242b377ce82c0275a919974d4de522b46d98db86cd1474017d3eaaf0750e21652563bfa64dc56f6bc41391a3e7d8d8c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j.jsonrpc@0.24.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eclipse-lsp4j/lsp4j"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.gson/gson@2.15.0?type=jar",
+      "group": "com.google.code.gson",
+      "name": "gson",
+      "version": "2.15.0",
+      "description": "Gson JSON library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4e7fd0c4d1b60fa0997ad421ea23f946"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3c8f3903bd90f774de74f126be756bbc1408abcb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "96d3dd843dc2911de01cdabcd50064cb9e860353102a0a78c96fd833d396fc7d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "63132e39102cd80877a6b61f84d74a39f480ba12db1f1ace86ab8a8b0f98ce26dd43b0830f40496f32700df0156ba3dfe4af4df1565726350107140305287c07"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "122d53a04f3b8622d473109161a2a17217fdf3e53d94a3faa63e68a0277e181fdbce7b89ab1229cb010cbe809b0ac7da"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f7d22b38b084a4874b9caa6f3f2ae9975cc9c28a83e5a9de1d24ff0c1ac589c05fecc39a2081683d267a8203c6f1dd30"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "570f9a3aa28e8f1837706c999216cecb43d9665b97e356c70f5d10c6ac7ae416"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "e7835b1e85abbc1d2fa3a94602df39a0558cd36b6708378e448cb62dd93d22e11a5a24a7025d161c0367e54bbd2542ccdc41d9ad607c499011596e74d29d0c2c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.gson/gson@2.15.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/gson"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/google/gson/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/gson/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b14d34985c0a78cf0ba19b5a18bffd403e08adcb2afde228ddef6e16121c7046dbebf58c04d3419311c4496c48aa93be"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f679af77deedf69b3c3066f7916583848c6fd32a950f9c0b0e2ef1da121717ba"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bca821931e438a1977b7b4356b5f8cebf485634f82159d505c48267c34e6a0f4fde9c2917331365f66dc0e52e2ca3a2db5256863584110c27ecebefc28741f63"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hamcrest/JavaHamcrest/hamcrest-core"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/hamcrest/JavaHamcrest/hamcrest-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "publisher": "Apache Software Foundation",
+      "group": "log4j",
+      "name": "log4j",
+      "version": "1.2.17",
+      "description": "Apache Log4j 1.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "04a41f0a068986f0f73485cf507c0f40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5af35056b4d257e4b64b9e8069c0746e8b08629f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1d31696445697720527091754369082a6651bd49781b6005deb94e56753406f9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f12937a69ba60d0f5e86265168d6a0d069ce20d95b99a3ace463987655e7c63053f4d7e36e32f2b53f86992b888ca477bf81253ad04c721896b397f94ee57fc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "80b79d5872dec949dff23d221636b5faf312f08fbea2b5e2a8db84a5f5955e13864aff4a288935cb53d4da3d61defbe1"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "0be025582340080ea191c4e2559395fe9957c8d0aeea040239dea8504ce035bd24150162898d18c863092697ef52501b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f7f31abcf8b57cf6fd18380b5d1a13f999e3d3d1d89bd25a4a3885fc832f4a29"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0e4a21cb87a6b8626aa8f580b307039d2b060a6abc53d35feac9ecb8ffc2e80b627a12a869b5b5bf30a6e9348cd4c5c3edca937859141614f3c1b14bd8d4ef93"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://logging.apache.org/log4j/1.2/"
+        },
+        {
+          "type": "build-system",
+          "url": "http://vmgump.apache.org/gump/public/logging-log4j-12/logging-log4j-12/index.html"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "scp://people.apache.org/www/people.apache.org/builds/logging/repo/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/bugzilla/describecomponents.cgi?product=Log4j"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/logging-log4j-user/"
+        },
+        {
+          "type": "vcs",
+          "url": "http://svn.apache.org/viewvc/logging/log4j/tags/v1_2_17_rc3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "590cfd9396424583879ca8ad732870406bab18325ac72fb2bbe188b9611278d6341700badf7cfc32525b8ff42900c905"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a06b3fd2fd1d9f4306b58125484e3605a395afe5ffe2c801e43ae462f366a430"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "a6d25ce3c14f9065f06dfd0e68e1dad5c03bd5de0a302c44ca4733d2cb87ec1bc6f0abd36d65aeee8caf328b6881432c4b682fa4b4b1fa931c3c950de5129fb2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://junit.org"
+        },
+        {
+          "type": "build-system",
+          "url": "https://github.com/junit-team/junit4/actions"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/junit-team/junit4/wiki/Download-and-Install"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/junit-team/junit4/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/junit-team/junit4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.javatuples/javatuples@1.2?type=jar",
+      "publisher": "The JAVATUPLES team",
+      "group": "org.javatuples",
+      "name": "javatuples",
+      "version": "1.2",
+      "description": "Java library for tuples in Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef17733530f36317ed5fa410bcd4a900"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "507312ac4b601204a72a83380badbca82683dd36"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2eda5b19d9820e1cc2f69fcd01639a715a673c11f8507e3d1ed593cf765d5e0a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f1ccf67bf9e265b26d5e727d00ac2a76b3bab55c43859ef2421a6c368e42682bdea7b61229a2a592e4f1c82c6e52f9b39d6c641b049136f8b627c7973cc3e845"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6b846630ead1227a666d94cb96801d1628e301c487601274bc5904cd17052bae38e6f24d64f5587d1c89d2ece0de6fcb"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9acc3f0401338f49fdcaebcba5ade295c3ae626468de3bdb636c0ffd5a574147a912c6d0a763df019bed4bf9ac37dbf2"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "7ca62e60136f10c2a606aa94d84bb2ab588131aff8c58f62ee235f1571192b7b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9bcbd816b628993c697acc3bbea738608de443f913310d50c6859fa8da74b8ad6837a90d13aaa5b309f392d4159c56f2b3fa45b80009b9c98f8c63d7ad35be33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javatuples/javatuples@1.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.javatuples.org"
+        },
+        {
+          "type": "distribution-intake",
+          "url": "http://oss.sonatype.org/service/local/staging/deploy/maven2"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:http://java-tuples.svn.sourceforge.net/svnroot/java-tuples/tags/javatuples/javatuples-1.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.7.7?type=jar",
+      "group": "info.picocli",
+      "name": "picocli",
+      "version": "4.7.7",
+      "description": "Java command line parser with both an annotations API and a programmatic API. Usage help with ANSI styles and colors. Autocomplete. Nested subcommands. Easily included as source to avoid adding a dependency.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "149402d1c0939a9afbf9ed7d6a2ae180"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "82bcae3dc45ddeb08b4954e2f596772a42219715"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f86e30fffd10d2b13b8caa8d4b237a7ee61f2ffccf5b1941de718b765d235bf8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "125a8d5cf9dac7f2d67ac82e281d47aab4f15643b4dd5e09199dd5048e385fa74f7f287ebd1162c9f23c488e0d616f1e46591015fe5319c6ad796cc4beddfff6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "91d445fc22d81964883a8b520771ea62bb6ba0fd4093a5b22ac00b9d025a302e16a2cb52c50bb33b9f29d380990a8a30"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "056eac83d293fa1fea73d5fa79da9216fc2af9c396971f700df3964985660e79ce362211a3de7f38e781ecbe77ef491b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "916249db6baafc31296ce795a9eae35f7ecd253d15e20e5c37e26fc6c206fd0a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "38586c496881613573c77b3edf24afc3325726698641cfd7236b197997b8264e8fbfa732731c8ca737b64e03be8ef7d0da9d93ffe300ffa82be0bf4dbe957419"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.7.7?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://picocli.info"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/remkop/picocli/tree/master"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.franca/org.franca.deploymodel.dsl@0.13.1?type=jar",
+        "pkg:maven/org.franca/org.franca.core@0.13.1?type=jar",
+        "pkg:maven/org.franca/org.franca.core.dsl@0.13.1?type=jar",
+        "pkg:maven/org.franca/org.franca.generators@0.13.1?type=jar",
+        "pkg:maven/org.franca/org.franca.deploymodel.ext.providers@0.13.1?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ecore@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.core@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.testing@2.38.0?type=jar",
+        "pkg:maven/log4j/log4j@1.2.17?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.javatuples/javatuples@1.2?type=jar",
+        "pkg:maven/info.picocli/picocli@4.7.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.franca/org.franca.deploymodel.dsl@0.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.franca/org.franca.core@0.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.franca/org.franca.core.dsl@0.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.franca/org.franca.generators@0.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.franca/org.franca.deploymodel.ext.providers@0.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.util@2.38.0?type=jar",
+        "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.xmi@2.37.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+        "pkg:maven/com.google.inject/guice@7.0.0?type=jar",
+        "pkg:maven/org.antlr/antlr-runtime@3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib.macro@2.38.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@33.4.0-jre?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@33.4.0-jre?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib.macro@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase.lib@2.38.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.util@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.lib@2.38.0?type=jar",
+        "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+        "pkg:maven/com.google.inject/guice@7.0.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.inject/guice@7.0.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+        "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+        "pkg:maven/com.google.guava/guava@33.4.0-jre?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.xmi@2.37.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.antlr/antlr-runtime@3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ecore@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.common.types@2.38.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.common.types@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+        "pkg:maven/org.ow2.asm/asm@9.7.1?type=jar",
+        "pkg:maven/io.github.classgraph/classgraph@4.8.179?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@9.7.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.github.classgraph/classgraph@4.8.179?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtend/org.eclipse.xtend.core@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.xbase@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+        "pkg:maven/org.eclipse.jdt/ecj@3.37.0?type=jar",
+        "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.core@3.37.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.jobs@3.15.200?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.contenttype@3.9.300?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.app@1.7.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.jobs@3.15.200?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.osgi/org.osgi.service.prefs@1.1.2?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.osgi/org.osgi.service.prefs@1.1.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.osgi/osgi.annotation@8.0.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.osgi/osgi.annotation@8.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.contenttype@3.9.300?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.equinox.app@1.7.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.jdt/ecj@3.37.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.core@3.37.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.resources@3.20.100?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.filesystem@1.10.300?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.text@3.14.0?type=jar",
+        "pkg:maven/org.eclipse.jdt/ecj@3.37.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.resources@3.20.100?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.expressions@3.9.300?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.filesystem@1.10.300?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.expressions@3.9.300?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.filesystem@1.10.300?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.registry@3.12.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.osgi@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.text@3.14.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.commands@3.12.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.preferences@3.11.0?type=jar",
+        "pkg:maven/org.eclipse.platform/org.eclipse.core.runtime@3.31.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.platform/org.eclipse.core.commands@3.12.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.platform/org.eclipse.equinox.common@3.19.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.testing@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ide@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j@0.24.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.ide@2.38.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.xtext/org.eclipse.xtext@2.38.0?type=jar",
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.change@2.16.0?type=jar",
+        "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j@0.24.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore.change@2.16.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j@0.24.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j.jsonrpc@0.24.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.lsp4j/org.eclipse.lsp4j.jsonrpc@0.24.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.gson/gson@2.15.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.code.gson/gson@2.15.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.javatuples/javatuples@1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.7.7?type=jar",
+      "dependsOn": []
+    }
+  ]
+}
