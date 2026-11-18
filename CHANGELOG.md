@@ -1,5 +1,38 @@
 # Changelog
 
+## 8.0.1 (2026-11-18)
+
+Security fixes: the hosted API moves to Spring Boot 4.1, the jar takes the log4j 1.2 API from reload4j, and every build dependency has one fixed version.
+
+Security:
+
+* The jar takes the log4j 1.2 API from reload4j 1.2.26 instead of
+  log4j 1.2.17, which is end of life with unfixed CVEs. The API and the
+  logging output are unchanged (SI-718, SI-719, SI-720, SI-721).
+* Hosted API (macchiato-web): Spring Boot 4.1.2, with Spring Framework
+  7.0.10 and Tomcat 11.0.27, replaces Spring Boot 3.3.5, whose Spring
+  Framework is end of life and whose Tomcat carries seven critical
+  advisories. The HTTP contract is unchanged (SI-710, SI-712, SI-713,
+  SI-714, SI-715, SI-716, SI-717, SI-722, SI-723, SI-724).
+* Hosted API: the image's JVM runs with -XX:-UseBASE64Intrinsics, which
+  closes Java4Shell (CVE-2026-114938) until a fixed Temurin 17 is
+  released (SI-734). The bundled macchiato-jre runtime (Temurin
+  17.0.20.1) is in the affected range, but the command line decodes no
+  untrusted Base64; it moves to a fixed Temurin 17 when one is released.
+* The unused 2021 sandbox prototype, which evaluated its input, is
+  removed from the repository (SI-725, SI-726, SI-727, SI-728, SI-729).
+
+Build:
+
+* Every dependency, of the project and of the build plugins, has one
+  fixed version, so the same commit always builds with the same
+  dependencies. CI fails a build that resolves a version range (SI-730).
+* A release whose runtime wheel is unchanged no longer fails because the
+  Windows launchers carry their build time in their headers (SI-737).
+
+Generator changes: none. No generator changed since 8.0.0, so generated
+output is the same.
+
 ## 8.0.0 (2026-11-13)
 
 FIDL checks without a deployment, the model as JSON, a public edition on GitHub, smaller DataCache servers, and a new error for elements without a size.
@@ -88,4 +121,3 @@ CI:
 * The Maven jobs run on the Corretto 17 Debian image, which fixes a
   Brotli decoder vulnerability in the CI images (SI-624); the Windows
   jobs run in containers.
-

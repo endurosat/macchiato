@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:42d8b296-47d8-3c98-bb14-4c837fb2325b",
+  "serialNumber": "urn:uuid:90edfd61-c736-3998-bee0-8c88e69ea211",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-13T08:29:37Z",
+    "timestamp": "2026-11-18T12:26:26Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -58,11 +58,11 @@
     },
     "component": {
       "type": "library",
-      "bom-ref": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar",
+      "bom-ref": "pkg:maven/org.endurosat/macchiato@8.0.1?type=jar",
       "group": "org.endurosat",
       "name": "macchiato",
-      "version": "8.0.0",
-      "purl": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar"
+      "version": "8.0.1",
+      "purl": "pkg:maven/org.endurosat/macchiato@8.0.1?type=jar"
     },
     "properties": [
       {
@@ -565,72 +565,6 @@
         {
           "type": "distribution-intake",
           "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
-      "publisher": "QOS.CH Sarl (Switzerland)",
-      "group": "ch.qos.reload4j",
-      "name": "reload4j",
-      "version": "1.2.26",
-      "description": "Reload4j revives EOLed log4j 1.x",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "33746f141a93713e900e8734ef7e6404"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "f9a29cea570c15844d2ec98bf8e2e523017a6a53"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "a7e86ae144541d04d24d1b7123d7425415477d50f387bb868e5c955aeaedd96f"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "4abb5e8dfcd24aeef2abd5fddfe81e02fd8de84193960fa7264a7ae22107abbd91aefa8128da450ac9fadede37738c00d7853beff2111bdb81f23a13d48c5779"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "705036d64a1b15d5029d3e5b807c5829f72f4a422090778003eddab9da0b79c365cfc8d9268ec33c4c66bc9ea7a5837d"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "762ab202aa8f6de3a882f2d6e73153e9daaf2171caf43101076f169f769f0146e486fd6b6a36cd1240b88ae3798b422e"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "8bed1099d73f3e9545f6c88ab13ce59d2ee0c30ca4f452f7d854bb03141da47b"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "d7c79198bffcfddc1a498c18afe18a7a01c1c5fe62dca8f0e6bf7792ec4cfdd4a446eb15336e92b78ee6006ee121b6cf8ea4b865f0d0cb872306c0ee77cccc58"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://reload4j.qos.ch"
-        },
-        {
-          "type": "distribution-intake",
-          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/qos-ch/reload4j"
         }
       ]
     },
@@ -3669,45 +3603,45 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
-      "publisher": "Apache Software Foundation",
-      "group": "log4j",
-      "name": "log4j",
-      "version": "1.2.17",
-      "description": "Apache Log4j 1.2",
+      "bom-ref": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
+      "publisher": "QOS.CH Sarl (Switzerland)",
+      "group": "ch.qos.reload4j",
+      "name": "reload4j",
+      "version": "1.2.26",
+      "description": "Reload4j revives EOLed log4j 1.x",
       "scope": "required",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "04a41f0a068986f0f73485cf507c0f40"
+          "content": "33746f141a93713e900e8734ef7e6404"
         },
         {
           "alg": "SHA-1",
-          "content": "5af35056b4d257e4b64b9e8069c0746e8b08629f"
+          "content": "f9a29cea570c15844d2ec98bf8e2e523017a6a53"
         },
         {
           "alg": "SHA-256",
-          "content": "1d31696445697720527091754369082a6651bd49781b6005deb94e56753406f9"
+          "content": "a7e86ae144541d04d24d1b7123d7425415477d50f387bb868e5c955aeaedd96f"
         },
         {
           "alg": "SHA-512",
-          "content": "3f12937a69ba60d0f5e86265168d6a0d069ce20d95b99a3ace463987655e7c63053f4d7e36e32f2b53f86992b888ca477bf81253ad04c721896b397f94ee57fc"
+          "content": "4abb5e8dfcd24aeef2abd5fddfe81e02fd8de84193960fa7264a7ae22107abbd91aefa8128da450ac9fadede37738c00d7853beff2111bdb81f23a13d48c5779"
         },
         {
           "alg": "SHA-384",
-          "content": "80b79d5872dec949dff23d221636b5faf312f08fbea2b5e2a8db84a5f5955e13864aff4a288935cb53d4da3d61defbe1"
+          "content": "705036d64a1b15d5029d3e5b807c5829f72f4a422090778003eddab9da0b79c365cfc8d9268ec33c4c66bc9ea7a5837d"
         },
         {
           "alg": "SHA3-384",
-          "content": "0be025582340080ea191c4e2559395fe9957c8d0aeea040239dea8504ce035bd24150162898d18c863092697ef52501b"
+          "content": "762ab202aa8f6de3a882f2d6e73153e9daaf2171caf43101076f169f769f0146e486fd6b6a36cd1240b88ae3798b422e"
         },
         {
           "alg": "SHA3-256",
-          "content": "f7f31abcf8b57cf6fd18380b5d1a13f999e3d3d1d89bd25a4a3885fc832f4a29"
+          "content": "8bed1099d73f3e9545f6c88ab13ce59d2ee0c30ca4f452f7d854bb03141da47b"
         },
         {
           "alg": "SHA3-512",
-          "content": "0e4a21cb87a6b8626aa8f580b307039d2b060a6abc53d35feac9ecb8ffc2e80b627a12a869b5b5bf30a6e9348cd4c5c3edca937859141614f3c1b14bd8d4ef93"
+          "content": "d7c79198bffcfddc1a498c18afe18a7a01c1c5fe62dca8f0e6bf7792ec4cfdd4a446eb15336e92b78ee6006ee121b6cf8ea4b865f0d0cb872306c0ee77cccc58"
         }
       ],
       "licenses": [
@@ -3717,31 +3651,19 @@
           }
         }
       ],
-      "purl": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "purl": "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
       "externalReferences": [
         {
           "type": "website",
-          "url": "http://logging.apache.org/log4j/1.2/"
-        },
-        {
-          "type": "build-system",
-          "url": "http://vmgump.apache.org/gump/public/logging-log4j-12/logging-log4j-12/index.html"
+          "url": "https://reload4j.qos.ch"
         },
         {
           "type": "distribution-intake",
-          "url": "scp://people.apache.org/www/people.apache.org/builds/logging/repo/"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://issues.apache.org/bugzilla/describecomponents.cgi?product=Log4j"
-        },
-        {
-          "type": "mailing-list",
-          "url": "http://mail-archives.apache.org/mod_mbox/logging-log4j-user/"
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
         },
         {
           "type": "vcs",
-          "url": "http://svn.apache.org/viewvc/logging/log4j/tags/v1_2_17_rc3"
+          "url": "https://github.com/qos-ch/reload4j"
         }
       ]
     },
@@ -3954,7 +3876,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:maven/org.endurosat/macchiato@8.0.0?type=jar",
+      "ref": "pkg:maven/org.endurosat/macchiato@8.0.1?type=jar",
       "dependsOn": [
         "pkg:maven/org.franca/org.franca.deploymodel.dsl@0.13.1?type=jar",
         "pkg:maven/org.franca/org.franca.core@0.13.1?type=jar",
@@ -3970,7 +3892,7 @@
         "pkg:maven/org.eclipse.emf/org.eclipse.emf.ecore@2.36.0?type=jar",
         "pkg:maven/org.eclipse.emf/org.eclipse.emf.common@2.30.0?type=jar",
         "pkg:maven/org.eclipse.xtext/org.eclipse.xtext.testing@2.38.0?type=jar",
-        "pkg:maven/log4j/log4j@1.2.17?type=jar",
+        "pkg:maven/ch.qos.reload4j/reload4j@1.2.26?type=jar",
         "pkg:maven/junit/junit@4.13.2?type=jar",
         "pkg:maven/org.javatuples/javatuples@1.2?type=jar",
         "pkg:maven/info.picocli/picocli@4.7.7?type=jar"
@@ -4314,10 +4236,6 @@
       "dependsOn": [
         "pkg:maven/com.google.errorprone/error_prone_annotations@2.36.0?type=jar"
       ]
-    },
-    {
-      "ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
-      "dependsOn": []
     },
     {
       "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
