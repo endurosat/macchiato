@@ -1,5 +1,95 @@
 # Changelog
 
+## 9.0.0 (2026-12-15)
+
+An external edition, the DataCache interface ID from the FIDL, a 16-bit check of interface IDs, and a semantic-diff rule for attributes.
+
+New:
+
+* Release editions: a new external edition, with the generators for
+  selected partners (c, c-gen3, dc, dc-gen3, py, py-gen3, upy), between
+  the internal edition (every generator) and the github edition (c-gen3
+  and py-gen3). Each edition has its own jar, wheel, licence notices,
+  SBOM and user guide. The guide has one page for each generator of its
+  jar (SI-623).
+* --list-generators [--json] prints the generators of the jar (SI-623).
+* Every release folder has a README.txt that gives one line for each
+  file. Development files are kept out of the releases (SI-752).
+* Semantic diff: attributes have a layout rule instead of SD-U04. An
+  attribute is matched by its @details id, and compared by the layout of
+  its type and by the method IDs of its getter and setter (SD-W13,
+  SD-W14, SD-W15, SD-C03). An appended attribute with a new ID, such as a
+  DataCache entry, needs a minor bump. noSubscriptions puts nothing on
+  the wire (SD-N11) (SI-832).
+
+Validation:
+
+* New error id.out-of-range, on every run, --check included: an
+  interface @details id above 0xFFFF does not fit the 16-bit interface
+  ID of the FP header. Method and broadcast IDs stay 32 bits (SI-830).
+* DataCache generators: new findings before any file is written:
+  dc.interface-id-conflict (error), dc.interface-id-property,
+  dc.interface-id-default and dc.interface-id-changed (warnings), and
+  dc.interface-id-range (error, a DC_IO_ProtocolID outside 0..0xFFFF)
+  (SI-829, SI-830).
+
+Fixes:
+
+* C Gen3 and Python Gen3: the element type of a named array type is
+  generated, also when only the array reaches it. Two types with the same
+  name in different type collections are no longer merged into one type
+  (SI-775).
+* js: classes are emitted for types reached through typedefs or struct
+  fields (SI-595, SI-584).
+* The closing quote after a generation is printed only when the
+  generation succeeded, in plain ASCII (SI-757).
+* Server mode: the class-data archive is written only on Java 21 or
+  newer, because the Java 17 archive dump can crash when the server stops
+  (SI-776).
+* Hosted API: a malformed parameter gets 400 instead of a server error
+  (SI-872).
+* The jar no longer contains dependencies that no code uses (SI-838,
+  SI-870).
+
+Generator changes:
+
+* DataCache (2.2 -> 3.1), DataCache Gen3 (3.2 -> 4.1): breaking, see
+  Compatibility.
+* C Gen (5.0 -> 5.2), C Gen3 (5.0 -> 5.2), Python Gen3 (4.0 -> 4.2),
+  Python legacy (2.2 -> 2.3), MicroPython (0.16 -> 0.18), JavaScript
+  (5.4 -> 5.7), Java Gen3 (2.4 -> 2.6), C# (0.6 -> 0.8), Gen2-to-Gen3 C
+  migration (1.1 -> 1.3), MkDocs (1.5 -> 1.6).
+* Every banner and every runtime file names the Macchiato release that
+  wrote it and its licence, so every generated file changes (SI-623).
+
+Compatibility (breaking):
+
+* DataCache: datacache_io.fidl takes its interface ID from the
+  @details: id of the DataCache interface. DC_IO_ProtocolID and its
+  default 0x88 are deprecated and apply only to an interface without an
+  ID. When the FIDL gives an ID other than 0x88 and the deployment sets
+  no property, the ID changes from 0x88: move the clients of the
+  DataCache to the new ID (dc.interface-id-changed warns about it). A
+  deployment whose ID does not change generates the same files apart
+  from the generator version (SI-829).
+* Validation: a FIDL with an interface @details id above 0xFFFF now
+  fails --check and generation with exit 1 (SI-830).
+* Nexus: the release files are in versions/<tag>/internal/ and
+  versions/<tag>/external/ instead of versions/<tag>/. The github edition
+  is no longer on Nexus (versions/<tag>/public/); it is on GitHub only
+  (SI-623).
+
+Licence:
+
+* The internal and external editions are under the Macchiato Software
+  License Agreement v1.0. The github edition is under the EnduroSat
+  Software License v1.0. Both replace MIT (SI-623).
+
+CI:
+
+* Each merge request is scanned with Aikido (SI-761). Dependency updates
+  come from the central Renovate runner (SI-738).
+
 ## 8.0.1 (2026-11-18)
 
 Security fixes: the hosted API moves to Spring Boot 4.1, the jar takes the log4j 1.2 API from reload4j, and every build dependency has one fixed version.

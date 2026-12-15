@@ -1,7 +1,7 @@
 # macchiato
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Java](https://img.shields.io/badge/Java-17-orange.svg)](https://adoptium.net/)
+[![License](https://img.shields.io/badge/license-EnduroSat%20Software%20License%20v1.0-blue.svg)](LICENSE)
+[![Java](https://img.shields.io/badge/Java-17%2B-orange.svg)](https://adoptium.net/)
 
 This repository publishes the release binaries and documentation of **macchiato**, the code generator for interfaces that use EnduroSat's Function Protocol (FP). It holds no source code.
 
@@ -11,9 +11,9 @@ macchiato reads interface definitions written in Franca IDL (FIDL) and the deplo
 
 ## Install
 
-Every release lists its files under Releases. Download what you need from there.
+Every release lists its files under Releases, with a `README.txt` that says what each one is for. Download what you need from there.
 
-**The jar.** Install a Java 17 runtime, then run:
+**The jar.** Install Java 17 or newer, then run:
 
 ```bash
 java -jar macchiato-<version>.jar --help
@@ -29,7 +29,7 @@ The `macchiato_jre` wheel carries a Java runtime, so no separate Java install is
 
 macchiato is not published on PyPI: a package named `macchiato` there is an unrelated project. Always install from the wheels of a Release.
 
-**Other platforms.** Install only the `macchiato` wheel and have Java 17 on your PATH.
+**Other platforms.** Install only the `macchiato` wheel and have Java 17 or newer on your PATH.
 
 ## First run
 
@@ -51,7 +51,7 @@ The user guide is the `macchiato_user_guide_<version>.zip` file of each release.
 
 ## Licence
 
-macchiato is licensed under the MIT licence, see [LICENSE](LICENSE). The notices and the software bill of materials of its third-party components are in the [licenses](licenses) folder.
+macchiato is licensed under the EnduroSat Software License v1.0, see [LICENSE](LICENSE). The notices and the software bill of materials of its third-party components are in the [licenses](licenses) folder.
 
 ## Support
 
